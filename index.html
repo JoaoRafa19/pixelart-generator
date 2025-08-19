@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Art AI Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'pixel': ['"Press Start 2P"', 'cursive'],
+            },
+            colors: {
+              'pixel-bg': '#1a1a1a',
+              'pixel-border': '#5c5c5c',
+              'pixel-text': '#e0e0e0',
+              'pixel-accent': '#00ff9d',
+              'pixel-accent-hover': '#00e68e',
+              'pixel-error': '#ff4141',
+            },
+            boxShadow: {
+              'pixel-hard': '6px 6px 0px 0px rgba(0, 0, 0, 0.75)',
+              'pixel-hard-sm': '4px 4px 0px 0px rgba(0, 0, 0, 0.75)',
+              'pixel-inset': 'inset 4px 4px 0px 0px rgba(0, 0, 0, 0.5)',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.15.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

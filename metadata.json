@@ -1,0 +1,5 @@
+{
+  "name": "Pixel Art AI Generator",
+  "description": "Generate unique pixel art from text prompts using Google's Imagen model. Describe your vision and watch it come to life in retro-style pixels.",
+  "requestFramePermissions": []
+}
